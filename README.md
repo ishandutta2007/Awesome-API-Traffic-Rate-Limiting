@@ -136,18 +136,16 @@ A curated list of the best open-source API & traffic rate limiting software, dis
 
 ## SaaS / Hosted Platforms
 
+### eSector Overview & Market Dynamics
 
+The global API Management and Cloud WAAP (Web Application and API Protection) market—which encompasses SaaS rate limiting—is estimated at **$7.4B–$10.9B in 2026** (with dedicated API rate-limiting platforms accounting for **$0.78B–$1.42B**). The sector is **moderately concentrated at the platform layer** among hyperscalers and edge CDN/security giants (AWS, Cloudflare, Akamai, Thales/Imperva) that bundle rate limiting into broader WAAP and gateway suites, while **fragmented at the specialized edge** with agile, developer-first and pure-play API security vendors.
 
-* [Cloudflare Rate Limiting & WAF](https://cloudflare.com) - Global Anycast edge rate limiting protecting websites and APIs against DDoS attacks, brute-force logins, and API abuse with sub-second rule propagation.
-
-* [Kong Konnect](https://konghq.com) - Managed enterprise API gateway platform offering distributed rate limiting, consumer usage quotas, and AI token rate-limiting policies across multi-cloud clusters.
-
-* [AWS WAF & AWS API Gateway Throttling](https://amazon.com) - Managed cloud web application firewall and API gateway providing rate-based rules, burst/steady-state throttling, and usage plan quotas.
-
-* [Fastly Edge Rate Limiting](https://fastly.com) - Real-time edge rate-limiting and DDoS mitigation service executing at the network edge to block abusive traffic before it reaches origin servers.
-
-* [Akamai App & API Protector](https://akamai.com) - Enterprise cloud WAAP and edge rate-limiting platform offering adaptive rate controls, bot management, and volumetric DDoS protection.
-
-* [Imperva Cloud WAF & API Security (Thales)](https://imperva.com) - Cloud edge security suite delivering granular API rate limiting, automated bot mitigation, and DDoS defense.
-
-* [Upstash Ratelimit](https://upstash.com) - Serverless, low-latency rate-limiting SDK and global Redis service engineered for Cloudflare Workers, Vercel Edge Functions, and Next.js.
+| Platform | Description | Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [AWS WAF & AWS API Gateway Throttling](https://amazon.com) | Managed cloud web application firewall and API gateway providing rate-based rules, burst/steady-state throttling, and usage plan quotas. | API Gateway: **$1.00/1M** requests (HTTP API) or **$3.50/1M** requests (REST API); AWS WAF: **$5.00/mo** per Web ACL + **$1.00/mo** per rule + **$0.60/1M** requests. | API Gateway: **1M HTTP API calls/mo** & **1M REST API calls/mo** free for **12 months**; AWS WAF: **no standalone free tier** (billed from first request). | **$128.7B** AWS revenue / **$716.9B** Amazon total (FY2025) |
+| [Imperva Cloud WAF & API Security (Thales)](https://imperva.com) | Cloud edge security suite delivering granular API rate limiting, automated bot mitigation, and DDoS defense. | Starts at **$59/mo** per site (entry/pro self-service) up to **$299+/mo**; enterprise App Protect Core packages start around **$6,000/yr** (10 Mbps). | **30-day free trial** of Cloud Application Security (WAF, DDoS, Bot Protection, CDN), capped at **100 Mbps** trial bandwidth. | **€22.1B** Thales Group revenue / **€3.85B** Cyber & Digital segment (FY2025) |
+| [Akamai App & API Protector](https://akamai.com) | Enterprise cloud WAAP and edge rate-limiting platform offering adaptive rate controls, bot management, and volumetric DDoS protection. | Enterprise quote-only (per-GB bandwidth or per-request consumption; baseline marketplace unit pricing from fractions of a cent per request). | **30-day free trial** available via Akamai sales/partner scoping for enterprise web and API traffic evaluation. | **$4.21B** revenue (FY2025) |
+| [Cloudflare Rate Limiting & WAF](https://cloudflare.com) | Global Anycast edge rate limiting protecting websites and APIs against DDoS attacks, brute-force logins, and API abuse with sub-second rule propagation. | Free plan at **$0/mo**; Pro starts at **$20/mo** (annual) / **$25/mo** (monthly); Business at **$200/mo** (annual). | **Free forever:** **1 Rate Limiting rule** per zone, **IP-based counting only** (`ip.src`), fixed-interval windows (e.g., 10s). | **$2.17B** revenue (FY2025) |
+| [Kong Konnect](https://konghq.com) | Managed enterprise API gateway platform offering distributed rate limiting, consumer usage quotas, and AI token rate-limiting policies across multi-cloud clusters. | Konnect Plus starts at **$0** base + usage-based (~**$200 per extra 1M requests** beyond included tier, capped at 10M/mo before Enterprise). | **30-day free trial** of Konnect Plus (no credit card required), transitioning to a restricted PoC/sandbox tier (**1M requests/mo** baseline). | **$2.0B** valuation (~**$100M** ARR) |
+| [Fastly Edge Rate Limiting](https://fastly.com) | Real-time edge rate-limiting and DDoS mitigation service executing at the network edge to block abusive traffic before it reaches origin servers. | Bundled platform packages start at **$1,500/mo** (Basic) and **$6,000/mo** (Starter), or custom usage-based enterprise contracts. | **$50/mo** recurring developer credit (no expiration, no credit card) for core CDN/Compute; Edge Rate Limiting requires sales/staff provisioning. | **$624M** revenue (FY2025) |
+| [Upstash Ratelimit](https://upstash.com) | Serverless, low-latency rate-limiting SDK and global Redis service engineered for Cloudflare Workers, Vercel Edge Functions, and Next.js. | Pay-As-You-Go at **$0.20 per 100K commands**; fixed plans start at **$10/mo** (250 MB storage). | **Free forever:** **500,000 commands/mo**, **250 MB** data, **10 GB/mo** bandwidth, **10,000 ops/sec**, **1 database**. | **~$12M–$13M** total funding (>**$1M** ARR, private) |
